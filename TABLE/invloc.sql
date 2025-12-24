@@ -1,0 +1,31 @@
+-- dmap_object_gen_tag : type : table name : invloc
+set search_path = demo,oracle,dmap_extension,public;
+create table "invloc"  (
+loccode numeric(12),
+locname varchar(100),
+loctype char(1) default 'W',
+addr varchar(500),
+ctname varchar(100),
+pin varchar(12),
+ph1 varchar(12),
+ph2 varchar(12),
+ph3 varchar(12),
+fx1 varchar(12),
+fx2 varchar(12),
+ext char(1) default 'N',
+lgt_appl char(1),
+abbre varchar(25),
+src_type char(1),
+src_loccode numeric(12),
+invlocgrp_code numeric(12),
+cstno varchar(100),
+lstno varchar(100),
+admou_code numeric(12),
+permit_appl char(1) default 'N',
+gatein_appl char(1) default 'N',
+pricetype char(1) default 'N',
+price_factor decimal(20, 3),
+admsite_code numeric(12),
+out_lgt_appl char(1) default 'N',
+out_permit_appl char(1) default 'N'
+) ;
